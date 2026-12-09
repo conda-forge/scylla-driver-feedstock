@@ -1,5 +1,5 @@
 {% set name = "scylla-driver" %}
-{% set version = "3.29.13" %}
+{% set version = "3.29.14" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 3da9f273175dce23bbb17452471398491984abf4d6a04e836ea50ae4f804e3ed
+  sha256: adf59aa32fdeca4f4f53f1a16b69259a53f1ede69daa91e2acc5d5694930027a
 
 build:
   script: {{ PYTHON }} -m pip install . -vv
